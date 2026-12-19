@@ -1,14 +1,5 @@
 {
   "seen": {
-    "254ab69bb5cf1490": 1,
-    "abcad3f5a2e9a13d": 1,
-    "ae730c366db4649c": 1,
-    "2501922ae5d9a5a9": 1,
-    "03d5262db50d2799": 1,
-    "8cd75bc2be494c3b": 1,
-    "7fe6572bf66b5101": 1,
-    "5328ea2aee1610ac": 1,
-    "a1a280a4b0ea5f82": 1,
     "f865b723a0ec83aa": 1,
     "b78d8db109189b40": 1,
     "ad5e39f46ed53b97": 1,
@@ -7900,6 +7891,15 @@
     "d86e895756ef6758": 1,
     "f7499d2e2cafac39": 1,
     "8b2d868fcec80b88": 1,
+    "d5da2c27c43d4dbe": 1,
+    "1304147052db54b7": 1,
+    "a8712f3a0f1c1d74": 1,
+    "63f633f213a5d78c": 1,
+    "eacad9e8f3c1ba17": 1,
+    "99b87f3c4866aa81": 1,
+    "84478b79a7683ddb": 1,
+    "9695a5f5fbd9a46a": 1,
+    "5b05885cfd322c3b": 1,
     "3579540c5a3b608c": 1,
     "8acf6f9c5728a638": 1,
     "481a62704c767503": 1,
@@ -7914,11 +7914,11 @@
     "0357d5d30a8f9b52": 1,
     "7767f9a831f42d84": 1,
     "d580d09d44dd26fc": 1,
-    "d5da2c27c43d4dbe": 1,
-    "1304147052db54b7": 1,
+    "30fc2e10fdc7088e": 1,
+    "1ddc218c1bff558e": 1,
     "f9ddb530409097f0": 1,
     "84bcbf21979107bf": 1,
-    "a8712f3a0f1c1d74": 1,
+    "6ec8db508defa918": 1,
     "4109df5693ed9f15": 1,
     "c9026adcef55268d": 1,
     "e248882ab4ef03e7": 1,
@@ -7956,7 +7956,7 @@
     "ce04d04a25e5a16f": 1,
     "27afbaafe5f4604d": 1,
     "79ef18bc0bf26562": 1,
-    "63f633f213a5d78c": 1,
+    "9673700439725b0d": 1,
     "d90b42352a1c6910": 1,
     "757f81f3d9875929": 1,
     "2b41d70775c925cb": 1,
@@ -7979,15 +7979,15 @@
     "3514af06f108406f": 1,
     "b16cf0d2841cdf60": 1,
     "bed69c5302b0233d": 1,
-    "eacad9e8f3c1ba17": 1,
+    "3ed52565395d6d97": 1,
     "d169172e633253b3": 1,
     "72aa4cff86b8d64c": 1,
     "4650e7a8463b6b6e": 1,
     "d94929d1f650ac3c": 1,
-    "99b87f3c4866aa81": 1,
-    "84478b79a7683ddb": 1,
-    "9695a5f5fbd9a46a": 1,
-    "5b05885cfd322c3b": 1,
+    "dc301f9228cdb52d": 1,
+    "f2cf390dca4f6d4d": 1,
+    "f9ed5e49f910e90a": 1,
+    "e4830d992991941f": 1,
     "e967adcac864c14e": 1,
     "39b931e72b0b1e17": 1,
     "4ed25e0b0aa0c102": 1,
@@ -8027,7 +8027,7 @@
   ],
   "error": "",
   "how": "browser",
-  "last_ok": 1797696544,
+  "last_ok": 1797709865,
   "pending": [],
   "deep": false,
   "pages": 1,
@@ -8046,8 +8046,8 @@
       "price": "313,10 ₽",
       "commission": "28,18 ₽",
       "amount": "48 851,68 ₽",
-      "profit_pct": "0,27%",
-      "profit_abs": "+130,82 ₽"
+      "profit_pct": "0,81%",
+      "profit_abs": "-394,18 ₽"
     },
     {
       "operation": "Покупка",
@@ -8058,8 +8058,8 @@
       "price": "785,32 ₽",
       "commission": "23,56 ₽",
       "amount": "39 735,06 ₽",
-      "profit_pct": "1,47%",
-      "profit_abs": "+584,32 ₽"
+      "profit_pct": "1,75%",
+      "profit_abs": "+697,04 ₽"
     },
     {
       "operation": "Покупка",
@@ -8070,8 +8070,8 @@
       "price": "940,00 ₽",
       "commission": "56,40 ₽",
       "amount": "147 330,90 ₽",
-      "profit_pct": "2,49%",
-      "profit_abs": "+3 674,10 ₽"
+      "profit_pct": "2,03%",
+      "profit_abs": "+2 984,10 ₽"
     },
     {
       "operation": "Покупка",
@@ -8082,8 +8082,8 @@
       "price": "786,99 ₽",
       "commission": "23,61 ₽",
       "amount": "39 818,61 ₽",
-      "profit_pct": "1,26%",
-      "profit_abs": "+500,76 ₽"
+      "profit_pct": "1,54%",
+      "profit_abs": "+613,49 ₽"
     },
     {
       "operation": "Покупка",
@@ -8094,68 +8094,8 @@
       "price": "937,90 ₽",
       "commission": "28,14 ₽",
       "amount": "47 699,64 ₽",
-      "profit_pct": "1,37%",
-      "profit_abs": "-655,64 ₽"
-    },
-    {
-      "operation": "Покупка",
-      "asset": "Росинтер Холдинг БО-01",
-      "isin": "RU000A10CM14",
-      "date": "17/12/2026",
-      "qty": "100",
-      "price": "414,90 ₽",
-      "commission": "24,89 ₽",
-      "amount": "42 981,89 ₽",
-      "profit_pct": "6,43%",
-      "profit_abs": "+2 765,11 ₽"
-    },
-    {
-      "operation": "Покупка",
-      "asset": "Спектр БО-02",
-      "isin": "RU000A10BQ03",
-      "date": "16/12/2026",
-      "qty": "100",
-      "price": "983,50 ₽",
-      "commission": "59,01 ₽",
-      "amount": "100 368,01 ₽",
-      "profit_pct": "0,76%",
-      "profit_abs": "-763,01 ₽"
-    },
-    {
-      "operation": "Покупка",
-      "asset": "iКаршеринг Руссия 001P-06",
-      "isin": "RU000A10BY52",
-      "date": "16/12/2026",
-      "qty": "400",
-      "price": "328,00 ₽",
-      "commission": "78,72 ₽",
-      "amount": "136 538,72 ₽",
-      "profit_pct": "0,1%",
-      "profit_abs": "+137,28 ₽"
-    },
-    {
-      "operation": "Покупка",
-      "asset": "МСБ-Лизинг 003P-04",
-      "isin": "RU000A10B735",
-      "date": "15/12/2026",
-      "qty": "80",
-      "price": "863,50 ₽",
-      "commission": "41,45 ₽",
-      "amount": "70 583,05 ₽",
-      "profit_pct": "1,34%",
-      "profit_abs": "+948,95 ₽"
-    },
-    {
-      "operation": "Покупка",
-      "asset": "МИРРИКО БО-П02",
-      "isin": "RU000A10AFQ3",
-      "date": "15/12/2026",
-      "qty": "100",
-      "price": "626,50 ₽",
-      "commission": "37,59 ₽",
-      "amount": "66 879,59 ₽",
-      "profit_pct": "1,94%",
-      "profit_abs": "-1 299,59 ₽"
+      "profit_pct": "0,89%",
+      "profit_abs": "-425,64 ₽"
     },
     {
       "operation": "Покупка",
@@ -8166,128 +8106,8 @@
       "price": "1 004,50 ₽",
       "commission": "60,27 ₽",
       "amount": "101 473,27 ₽",
-      "profit_pct": "0,4%",
-      "profit_abs": "+404,73 ₽"
-    },
-    {
-      "operation": "Покупка",
-      "asset": "БИАНКА ПРЕМИУМ БО-01",
-      "isin": "RU000A1097X8",
-      "date": "11/12/2026",
-      "qty": "50",
-      "price": "387,00 ₽",
-      "commission": "11,61 ₽",
-      "amount": "19 771,11 ₽",
-      "profit_pct": "72,78%",
-      "profit_abs": "+14 390,39 ₽"
-    },
-    {
-      "operation": "Покупка",
-      "asset": "ЛКПРОГР БО-01",
-      "isin": "RU000A10E7D8",
-      "date": "10/12/2026",
-      "qty": "10",
-      "price": "402,80 ₽",
-      "commission": "2,42 ₽",
-      "amount": "4 095,72 ₽",
-      "profit_pct": "53,78%",
-      "profit_abs": "+2 202,48 ₽"
-    },
-    {
-      "operation": "Покупка",
-      "asset": "ПКО ЮСВ 1Р2",
-      "isin": "RU000A10G6S6",
-      "date": "10/12/2026",
-      "qty": "100",
-      "price": "910,00 ₽",
-      "commission": "54,60 ₽",
-      "amount": "92 055,60 ₽",
-      "profit_pct": "4,18%",
-      "profit_abs": "+3 843,40 ₽"
-    },
-    {
-      "operation": "Покупка",
-      "asset": "Аэрофьюэлз003Р-01",
-      "isin": "RU000A10E4Y1",
-      "date": "10/12/2026",
-      "qty": "50",
-      "price": "949,90 ₽",
-      "commission": "28,50 ₽",
-      "amount": "48 866,00 ₽",
-      "profit_pct": "4,22%",
-      "profit_abs": "+2 063,00 ₽"
-    },
-    {
-      "operation": "Покупка",
-      "asset": "Сибирский КХП 001P-03",
-      "isin": "RU000A10BHX3",
-      "date": "09/12/2026",
-      "qty": "50",
-      "price": "643,15 ₽",
-      "commission": "19,29 ₽",
-      "amount": "32 770,79 ₽",
-      "profit_pct": "19,26%",
-      "profit_abs": "+3 787,33 ₽"
-    },
-    {
-      "operation": "Покупка",
-      "asset": "МИРРИКО БО-П03",
-      "isin": "RU000A10C3N8",
-      "date": "09/12/2026",
-      "qty": "5",
-      "price": "498,50 ₽",
-      "commission": "1,50 ₽",
-      "amount": "2 494,00 ₽",
-      "profit_pct": "12,91%",
-      "profit_abs": "+322,00 ₽"
-    },
-    {
-      "operation": "Покупка",
-      "asset": "АПРИ БО-002Р-10",
-      "isin": "RU000A10BM56",
-      "date": "09/12/2026",
-      "qty": "50",
-      "price": "556,40 ₽",
-      "commission": "16,69 ₽",
-      "amount": "28 779,69 ₽",
-      "profit_pct": "20,8%",
-      "profit_abs": "+5 984,81 ₽"
-    },
-    {
-      "operation": "Покупка",
-      "asset": "БИЗНЕС АЛЬЯНС 001P-09",
-      "isin": "RU000A10EN78",
-      "date": "09/12/2026",
-      "qty": "50",
-      "price": "624,20 ₽",
-      "commission": "18,73 ₽",
-      "amount": "31 872,73 ₽",
-      "profit_pct": "19,29%",
-      "profit_abs": "+6 146,77 ₽"
-    },
-    {
-      "operation": "Покупка",
-      "asset": "СКС ЛОМБАРД БО-02",
-      "isin": "RU000A10CST6",
-      "date": "09/12/2026",
-      "qty": "200",
-      "price": "582,20 ₽",
-      "commission": "69,86 ₽",
-      "amount": "120 059,86 ₽",
-      "profit_pct": "33,06%",
-      "profit_abs": "+19 844,07 ₽"
-    },
-    {
-      "operation": "Покупка",
-      "asset": "АСВ БО-06-001P",
-      "isin": "RU000A10G7Z9",
-      "date": "09/12/2026",
-      "qty": "130",
-      "price": "755,00 ₽",
-      "commission": "58,89 ₽",
-      "amount": "99 234,59 ₽",
-      "profit_pct": "17,11%",
-      "profit_abs": "+13 063,70 ₽"
+      "profit_pct": "0,52%",
+      "profit_abs": "+524,73 ₽"
     },
     {
       "operation": "Покупка",
@@ -8298,20 +8118,8 @@
       "price": "770,20 ₽",
       "commission": "6,93 ₽",
       "amount": "11 767,08 ₽",
-      "profit_pct": "16,89%",
-      "profit_abs": "+1 987,47 ₽"
-    },
-    {
-      "operation": "Покупка",
-      "asset": "Южноуральский ЛЦ 001Р-01",
-      "isin": "RU000A10D3P2",
-      "date": "09/12/2026",
-      "qty": "50",
-      "price": "834,61 ₽",
-      "commission": "25,04 ₽",
-      "amount": "41 785,54 ₽",
-      "profit_pct": "6,98%",
-      "profit_abs": "+2 915,40 ₽"
+      "profit_pct": "16,7%",
+      "profit_abs": "+1 964,97 ₽"
     },
     {
       "operation": "Покупка",
@@ -8322,8 +8130,8 @@
       "price": "860,10 ₽",
       "commission": "51,61 ₽",
       "amount": "86 825,61 ₽",
-      "profit_pct": "17,14%",
-      "profit_abs": "+14 883,39 ₽"
+      "profit_pct": "18,43%",
+      "profit_abs": "+16 003,39 ₽"
     },
     {
       "operation": "Покупка",
@@ -8334,58 +8142,10 @@
       "price": "660,00 ₽",
       "commission": "59,40 ₽",
       "amount": "99 519,90 ₽",
-      "profit_pct": "25,52%",
-      "profit_abs": "+16 930,40 ₽"
-    },
-    {
-      "operation": "Покупка",
-      "asset": "ЛКПРОГР БО-01",
-      "isin": "RU000A10E7D8",
-      "date": "09/12/2026",
-      "qty": "140",
-      "price": "397,40 ₽",
-      "commission": "33,38 ₽",
-      "amount": "56 482,78 ₽",
-      "profit_pct": "56,11%",
-      "profit_abs": "+9 054,86 ₽"
-    },
-    {
-      "operation": "Покупка",
-      "asset": "ДиректЛизинг БО 002Р-05",
-      "isin": "RU000A10BUN7",
-      "date": "08/12/2026",
-      "qty": "200",
-      "price": "532,00 ₽",
-      "commission": "63,84 ₽",
-      "amount": "108 899,84 ₽",
-      "profit_pct": "5,24%",
-      "profit_abs": "+5 708,37 ₽"
-    },
-    {
-      "operation": "Покупка",
-      "asset": "МИРРИКО БО-П03",
-      "isin": "RU000A10C3N8",
-      "date": "08/12/2026",
-      "qty": "195",
-      "price": "421,00 ₽",
-      "commission": "49,26 ₽",
-      "amount": "85 630,86 ₽",
-      "profit_pct": "28,25%",
-      "profit_abs": "+11 786,40 ₽"
-    },
-    {
-      "operation": "Покупка",
-      "asset": "ДиректЛизинг БО 002Р-05",
-      "isin": "RU000A10BUN7",
-      "date": "08/12/2026",
-      "qty": "50",
-      "price": "501,14 ₽",
-      "commission": "15,03 ₽",
-      "amount": "25 681,03 ₽",
-      "profit_pct": "11,57%",
-      "profit_abs": "+2 971,02 ₽"
+      "profit_pct": "24,98%",
+      "profit_abs": "+16 570,40 ₽"
     }
   ],
-  "old_count": 29,
-  "old_at": 1797696546
+  "old_count": 9,
+  "old_at": 1797709867
 }
