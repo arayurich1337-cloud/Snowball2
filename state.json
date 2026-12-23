@@ -1,40 +1,5 @@
 {
   "seen": {
-    "141a60d87abd8449": 1,
-    "7db23bff47f2e4db": 1,
-    "fc8fadb57485b7aa": 1,
-    "ebc92eb0becd8bc8": 1,
-    "4028b06c7d426592": 1,
-    "2ae39c98ae51d8d7": 1,
-    "164e8ade4af75dc1": 1,
-    "a5870c5129d5747a": 1,
-    "0a2d128eccb15f46": 1,
-    "30b4dcba3e5ec919": 1,
-    "ebef6a52bf16d444": 1,
-    "a13895210c7d4a7f": 1,
-    "1c07b9f38e7fcbe5": 1,
-    "1213dea7e0d9521d": 1,
-    "35439e8e71a49a72": 1,
-    "20f3a0b1bca9538b": 1,
-    "0b2622b84853dcf8": 1,
-    "c16a13a244c36f83": 1,
-    "b89f7bc6a0bcd160": 1,
-    "3385796ad8a0351c": 1,
-    "78e0345bb2e73ec8": 1,
-    "062ec1c33b017ab2": 1,
-    "1232004a2092b994": 1,
-    "d6ce60ede6e1c196": 1,
-    "cdbeac3e2d389f01": 1,
-    "4063d42deba2eb61": 1,
-    "dd2d9b3379a9d9b2": 1,
-    "ad08d79ba6810260": 1,
-    "585723fb2245032c": 1,
-    "91ef5c786ffb9f4d": 1,
-    "db17d08738d1877d": 1,
-    "2df0877349bd4a2a": 1,
-    "e956029124a2b8a8": 1,
-    "f7627d9a43a13a83": 1,
-    "00974c0282230e40": 1,
     "8c1ccc79eacfd89b": 1,
     "58182f7c8dccca21": 1,
     "9f6cda62b9d1a2d7": 1,
@@ -7900,27 +7865,62 @@
     "31781da8471be81f": 1,
     "0bee6fd5bb7f1141": 1,
     "22080793a419d4e8": 1,
+    "54e6e9b1eb9ecd8a": 1,
+    "eebd5345efbaea6e": 1,
+    "fd0d75cbcc858716": 1,
+    "73d8c7e875ab5747": 1,
+    "b89580462ca338e7": 1,
+    "61d89f8b89f7d7e0": 1,
+    "42c804f2d99f9451": 1,
+    "3ebedf1e73e3f535": 1,
+    "fed92b7ce8a8983e": 1,
+    "c60c96758f20af8d": 1,
+    "096640da53e77633": 1,
+    "e4e4bb5ab435fbaa": 1,
+    "2b5152d65c51a6b9": 1,
+    "d2945dbf5248813e": 1,
+    "fe923beb640a70f3": 1,
+    "ebb0f61841095b64": 1,
+    "2f334550430362c3": 1,
+    "9673700439725b0d": 1,
+    "5577a9d98766fb13": 1,
+    "4b9cadac6ce834db": 1,
+    "f19df7eca07e5b38": 1,
+    "fbf605963910f688": 1,
+    "f426087ec522df52": 1,
+    "c57040348fdf9f30": 1,
+    "caef8b9d2776d881": 1,
+    "09a56a46ac1c2366": 1,
+    "fa398edea05fe8bb": 1,
+    "07a169a2b9e6ed71": 1,
+    "4882c9a0d93af6b6": 1,
+    "f27bbb6cec99a8f7": 1,
+    "93971dcccdb3c43a": 1,
+    "77f1e77eb4043638": 1,
+    "d444871e3cf4e39d": 1,
+    "fd2dd33aed32b299": 1,
+    "70c910cb105959f1": 1,
     "0357d5d30a8f9b52": 1,
     "6d5fc4cb7cd71a99": 1,
     "42fd4713e1c4a0ca": 1,
     "dd6dd3fff42b77f9": 1,
     "7767f9a831f42d84": 1,
-    "54e6e9b1eb9ecd8a": 1,
-    "eebd5345efbaea6e": 1,
-    "fd0d75cbcc858716": 1,
+    "b012a585158b1648": 1,
+    "0d5ffc2b0354dca1": 1,
+    "15a2770b66c62ba9": 1,
     "c9026adcef55268d": 1,
-    "73d8c7e875ab5747": 1,
-    "b89580462ca338e7": 1,
-    "61d89f8b89f7d7e0": 1,
-    "42c804f2d99f9451": 1,
+    "47eb16aa7847c4cc": 1,
+    "96a6ff6ec038d86c": 1,
+    "1ca124c804d21dc7": 1,
+    "3cc2012d6afa71a7": 1,
     "f9ddb530409097f0": 1,
     "4b2e8845bbb36afe": 1,
-    "3ebedf1e73e3f535": 1,
-    "fed92b7ce8a8983e": 1,
+    "723bc4f1180fe11d": 1,
+    "12eb9137233b191d": 1,
     "58d840ca03856d01": 1,
-    "c60c96758f20af8d": 1,
-    "096640da53e77633": 1,
-    "e4e4bb5ab435fbaa": 1,
+    "2e81c8f31e532e45": 1,
+    "92e9459a3db47be4": 1,
+    "ce49b46caca12c19": 1,
     "13147c31c4ae9236": 1,
     "c630c21ae3e893ff": 1,
     "fb9a936a4c6cda77": 1,
@@ -7930,36 +7930,36 @@
     "b0220fff5c0e490e": 1,
     "1bd758359de0a987": 1,
     "35eb80ec9d4b884b": 1,
-    "2b5152d65c51a6b9": 1,
+    "5dd0364cbc9f493f": 1,
     "027ddbc5a6143eb1": 1,
-    "d2945dbf5248813e": 1,
+    "13556e1b09347f9a": 1,
     "46e511657b8074a0": 1,
-    "fe923beb640a70f3": 1,
-    "ebb0f61841095b64": 1,
+    "a428125fd2fcdd6d": 1,
+    "02ee8a69469d8453": 1,
     "678a21b0d6c79621": 1,
     "49236ffe95cac1a2": 1,
     "e95aedc6ab55f1f6": 1,
     "41cfa6257194f97a": 1,
     "dc10c0fc0d35cb94": 1,
     "2e3b4e1525d54172": 1,
-    "2f334550430362c3": 1,
+    "aea6e55fc9894da0": 1,
     "27afbaafe5f4604d": 1,
     "e287b032b2a696b8": 1,
     "ce04d04a25e5a16f": 1,
     "79ef18bc0bf26562": 1,
     "0d89075188135446": 1,
-    "9673700439725b0d": 1,
+    "9b82abd4a1ecaa8e": 1,
     "d90b42352a1c6910": 1,
     "2b41d70775c925cb": 1,
     "75e996aca00ae748": 1,
     "757f81f3d9875929": 1,
     "538f45c46b625de7": 1,
-    "5577a9d98766fb13": 1,
-    "4b9cadac6ce834db": 1,
+    "57a162e7a2d51091": 1,
+    "c7262f4db558d62e": 1,
     "56122eba2a041e24": 1,
     "c7de2086afb8e201": 1,
-    "f19df7eca07e5b38": 1,
-    "fbf605963910f688": 1,
+    "3e5b7e83233bca88": 1,
+    "7a12904ef3141f9e": 1,
     "8cbb61b479b01e80": 1,
     "3514af06f108406f": 1,
     "d6cdff34b3f95e3c": 1,
@@ -7970,17 +7970,17 @@
     "337f0c493d6c36c2": 1,
     "b16cf0d2841cdf60": 1,
     "d4e899085c4d7a0f": 1,
-    "f426087ec522df52": 1,
-    "c57040348fdf9f30": 1,
+    "96c53df82fffecc0": 1,
+    "1c6daef1ba91b968": 1,
     "72aa4cff86b8d64c": 1,
     "4650e7a8463b6b6e": 1,
     "d94929d1f650ac3c": 1,
     "d169172e633253b3": 1,
-    "caef8b9d2776d881": 1,
-    "09a56a46ac1c2366": 1,
-    "fa398edea05fe8bb": 1,
-    "07a169a2b9e6ed71": 1,
-    "4882c9a0d93af6b6": 1,
+    "8ee743bdfcf83475": 1,
+    "ab1da5f6b86d01e9": 1,
+    "b30f7d56dc0b529b": 1,
+    "627c49e018aeaf1c": 1,
+    "19cf7232cf59f581": 1,
     "99f3f4f779daa8b3": 1,
     "1c4568c0634fe72a": 1,
     "dbe7f65d1820d130": 1,
@@ -7992,13 +7992,13 @@
     "c543c54ced559d3b": 1,
     "6c03ad9b6ab0862c": 1,
     "787cbb024cea73f6": 1,
-    "f27bbb6cec99a8f7": 1,
+    "0e91516151afb4aa": 1,
     "9b75b3e3cbdeb2ca": 1,
-    "93971dcccdb3c43a": 1,
-    "77f1e77eb4043638": 1,
-    "d444871e3cf4e39d": 1,
-    "fd2dd33aed32b299": 1,
-    "70c910cb105959f1": 1,
+    "c11da103a3982689": 1,
+    "42162cc1ea81463b": 1,
+    "b8ada7669ae509a0": 1,
+    "ca7f8cd3ac2db604": 1,
+    "c892605b36842a85": 1,
     "84f9be9067f09413": 1
   },
   "count": 4251,
@@ -8027,7 +8027,7 @@
   ],
   "error": "",
   "how": "browser",
-  "last_ok": 1797977742,
+  "last_ok": 1798018770,
   "pending": [],
   "deep": false,
   "pages": 1,
@@ -8039,6 +8039,66 @@
   "old_hold": [
     {
       "operation": "Покупка",
+      "asset": "МИРРИКО БО-П02",
+      "isin": "RU000A10AFQ3",
+      "date": "22/12/2026",
+      "qty": "50",
+      "price": "629,90 ₽",
+      "commission": "18,90 ₽",
+      "amount": "31 538,40 ₽",
+      "profit_pct": "4,79%",
+      "profit_abs": "+1 511,10 ₽"
+    },
+    {
+      "operation": "Покупка",
+      "asset": "Балтийский лизинг ООО БО-П22",
+      "isin": "RU000A10DUQ6",
+      "date": "22/12/2026",
+      "qty": "500",
+      "price": "382,50 ₽",
+      "commission": "46,80 ₽",
+      "amount": "191 571,80 ₽",
+      "profit_pct": "4,69%",
+      "profit_abs": "+8 978,20 ₽"
+    },
+    {
+      "operation": "Покупка",
+      "asset": "ВУШ БО 001P-05",
+      "isin": "RU000A10E6D0",
+      "date": "22/12/2026",
+      "qty": "130",
+      "price": "630,20 ₽",
+      "commission": "49,16 ₽",
+      "amount": "84 169,56 ₽",
+      "profit_pct": "3,39%",
+      "profit_abs": "+2 849,84 ₽"
+    },
+    {
+      "operation": "Покупка",
+      "asset": "АПРИ БО-002Р-13",
+      "isin": "RU000A10E5C4",
+      "date": "22/12/2026",
+      "qty": "150",
+      "price": "394,90 ₽",
+      "commission": "35,54 ₽",
+      "amount": "59 672,54 ₽",
+      "profit_pct": "4,49%",
+      "profit_abs": "+2 676,46 ₽"
+    },
+    {
+      "operation": "Покупка",
+      "asset": "ГК Самолет БО-П14",
+      "isin": "RU000A1095L7",
+      "date": "22/12/2026",
+      "qty": "150",
+      "price": "254,50 ₽",
+      "commission": "22,90 ₽",
+      "amount": "40 194,40 ₽",
+      "profit_pct": "5,17%",
+      "profit_abs": "-2 079,40 ₽"
+    },
+    {
+      "operation": "Покупка",
       "asset": "Страна Девелопмент 002Р-02",
       "isin": "RU000A10E6J7",
       "date": "21/12/2026",
@@ -8046,8 +8106,8 @@
       "price": "944,00 ₽",
       "commission": "56,64 ₽",
       "amount": "96 255,64 ₽",
-      "profit_pct": "0,01%",
-      "profit_abs": "+12,36 ₽"
+      "profit_pct": "0,02%",
+      "profit_abs": "-18,64 ₽"
     },
     {
       "operation": "Покупка",
@@ -8058,8 +8118,8 @@
       "price": "940,00 ₽",
       "commission": "56,40 ₽",
       "amount": "147 330,90 ₽",
-      "profit_pct": "2,61%",
-      "profit_abs": "-3 840,90 ₽"
+      "profit_pct": "3,05%",
+      "profit_abs": "-4 490,40 ₽"
     },
     {
       "operation": "Покупка",
@@ -8070,8 +8130,8 @@
       "price": "785,32 ₽",
       "commission": "23,56 ₽",
       "amount": "39 735,06 ₽",
-      "profit_pct": "0,66%",
-      "profit_abs": "+261,29 ₽"
+      "profit_pct": "1,19%",
+      "profit_abs": "-470,88 ₽"
     },
     {
       "operation": "Покупка",
@@ -8082,8 +8142,8 @@
       "price": "786,99 ₽",
       "commission": "23,61 ₽",
       "amount": "39 818,61 ₽",
-      "profit_pct": "0,45%",
-      "profit_abs": "+177,74 ₽"
+      "profit_pct": "1,39%",
+      "profit_abs": "-554,43 ₽"
     },
     {
       "operation": "Покупка",
@@ -8094,8 +8154,8 @@
       "price": "313,10 ₽",
       "commission": "28,18 ₽",
       "amount": "48 851,68 ₽",
-      "profit_pct": "18,38%",
-      "profit_abs": "-8 980,18 ₽"
+      "profit_pct": "21,98%",
+      "profit_abs": "-10 736,68 ₽"
     },
     {
       "operation": "Покупка",
@@ -8106,8 +8166,8 @@
       "price": "981,00 ₽",
       "commission": "58,86 ₽",
       "amount": "102 065,86 ₽",
-      "profit_pct": "0,21%",
-      "profit_abs": "+217,14 ₽"
+      "profit_pct": "0,26%",
+      "profit_abs": "+270,14 ₽"
     },
     {
       "operation": "Покупка",
@@ -8118,8 +8178,8 @@
       "price": "937,90 ₽",
       "commission": "28,14 ₽",
       "amount": "47 699,64 ₽",
-      "profit_pct": "0,24%",
-      "profit_abs": "-112,14 ₽"
+      "profit_pct": "4,11%",
+      "profit_abs": "-1 958,14 ₽"
     },
     {
       "operation": "Покупка",
@@ -8130,8 +8190,8 @@
       "price": "414,90 ₽",
       "commission": "24,89 ₽",
       "amount": "42 981,89 ₽",
-      "profit_pct": "2,17%",
-      "profit_abs": "+934,11 ₽"
+      "profit_pct": "3,71%",
+      "profit_abs": "-1 595,89 ₽"
     },
     {
       "operation": "Покупка",
@@ -8142,8 +8202,8 @@
       "price": "983,50 ₽",
       "commission": "59,01 ₽",
       "amount": "100 368,01 ₽",
-      "profit_pct": "1,18%",
-      "profit_abs": "-1 187,01 ₽"
+      "profit_pct": "1,17%",
+      "profit_abs": "-1 172,01 ₽"
     },
     {
       "operation": "Покупка",
@@ -8154,8 +8214,8 @@
       "price": "328,00 ₽",
       "commission": "78,72 ₽",
       "amount": "136 538,72 ₽",
-      "profit_pct": "10,47%",
-      "profit_abs": "-14 298,72 ₽"
+      "profit_pct": "13,59%",
+      "profit_abs": "-18 558,72 ₽"
     },
     {
       "operation": "Покупка",
@@ -8166,8 +8226,8 @@
       "price": "863,50 ₽",
       "commission": "41,45 ₽",
       "amount": "70 583,05 ₽",
-      "profit_pct": "1,97%",
-      "profit_abs": "+1 391,35 ₽"
+      "profit_pct": "1,76%",
+      "profit_abs": "+1 241,75 ₽"
     },
     {
       "operation": "Покупка",
@@ -8178,8 +8238,20 @@
       "price": "626,50 ₽",
       "commission": "37,59 ₽",
       "amount": "66 879,59 ₽",
-      "profit_pct": "0,49%",
-      "profit_abs": "-330,59 ₽"
+      "profit_pct": "1,17%",
+      "profit_abs": "-780,59 ₽"
+    },
+    {
+      "operation": "Покупка",
+      "asset": "Медскан 001Р-01",
+      "isin": "RU000A10BYZ3",
+      "date": "14/12/2026",
+      "qty": "100",
+      "price": "1 004,50 ₽",
+      "commission": "60,27 ₽",
+      "amount": "101 473,27 ₽",
+      "profit_pct": "0,46%",
+      "profit_abs": "+465,73 ₽"
     },
     {
       "operation": "Покупка",
@@ -8190,8 +8262,8 @@
       "price": "387,00 ₽",
       "commission": "11,61 ₽",
       "amount": "19 771,11 ₽",
-      "profit_pct": "63,21%",
-      "profit_abs": "+12 496,89 ₽"
+      "profit_pct": "65,52%",
+      "profit_abs": "+12 953,39 ₽"
     },
     {
       "operation": "Покупка",
@@ -8202,8 +8274,20 @@
       "price": "949,90 ₽",
       "commission": "28,50 ₽",
       "amount": "48 866,00 ₽",
-      "profit_pct": "2,55%",
-      "profit_abs": "+1 245,00 ₽"
+      "profit_pct": "3,43%",
+      "profit_abs": "+1 677,50 ₽"
+    },
+    {
+      "operation": "Покупка",
+      "asset": "Феррум БП2",
+      "isin": "RU000A10CRG5",
+      "date": "10/12/2026",
+      "qty": "200",
+      "price": "365,60 ₽",
+      "commission": "43,87 ₽",
+      "amount": "73 163,87 ₽",
+      "profit_pct": "42,72%",
+      "profit_abs": "+31 254,13 ₽"
     },
     {
       "operation": "Покупка",
@@ -8214,8 +8298,8 @@
       "price": "910,00 ₽",
       "commission": "54,60 ₽",
       "amount": "92 055,60 ₽",
-      "profit_pct": "4,52%",
-      "profit_abs": "+4 162,40 ₽"
+      "profit_pct": "3,24%",
+      "profit_abs": "+2 984,40 ₽"
     },
     {
       "operation": "Покупка",
@@ -8226,8 +8310,8 @@
       "price": "402,80 ₽",
       "commission": "2,42 ₽",
       "amount": "4 095,72 ₽",
-      "profit_pct": "64,67%",
-      "profit_abs": "+2 648,78 ₽"
+      "profit_pct": "65,04%",
+      "profit_abs": "+2 663,98 ₽"
     },
     {
       "operation": "Покупка",
@@ -8238,8 +8322,8 @@
       "price": "660,00 ₽",
       "commission": "59,40 ₽",
       "amount": "99 519,90 ₽",
-      "profit_pct": "27,22%",
-      "profit_abs": "+18 057,40 ₽"
+      "profit_pct": "21,14%",
+      "profit_abs": "+14 024,40 ₽"
     },
     {
       "operation": "Покупка",
@@ -8250,8 +8334,8 @@
       "price": "643,15 ₽",
       "commission": "19,29 ₽",
       "amount": "32 770,79 ₽",
-      "profit_pct": "17,51%",
-      "profit_abs": "+3 442,93 ₽"
+      "profit_pct": "17,58%",
+      "profit_abs": "+3 455,83 ₽"
     },
     {
       "operation": "Покупка",
@@ -8262,8 +8346,8 @@
       "price": "397,40 ₽",
       "commission": "33,38 ₽",
       "amount": "56 482,78 ₽",
-      "profit_pct": "67,17%",
-      "profit_abs": "+10 840,06 ₽"
+      "profit_pct": "67,55%",
+      "profit_abs": "+10 900,86 ₽"
     },
     {
       "operation": "Покупка",
@@ -8274,8 +8358,8 @@
       "price": "498,50 ₽",
       "commission": "1,50 ₽",
       "amount": "2 494,00 ₽",
-      "profit_pct": "15,88%",
-      "profit_abs": "+396,05 ₽"
+      "profit_pct": "10,05%",
+      "profit_abs": "+250,65 ₽"
     },
     {
       "operation": "Покупка",
@@ -8286,8 +8370,8 @@
       "price": "860,10 ₽",
       "commission": "51,61 ₽",
       "amount": "86 825,61 ₽",
-      "profit_pct": "17,04%",
-      "profit_abs": "+14 796,39 ₽"
+      "profit_pct": "17,13%",
+      "profit_abs": "+14 870,39 ₽"
     },
     {
       "operation": "Покупка",
@@ -8298,8 +8382,8 @@
       "price": "489,90 ₽",
       "commission": "5,88 ₽",
       "amount": "10 066,88 ₽",
-      "profit_pct": "7,97%",
-      "profit_abs": "+802,52 ₽"
+      "profit_pct": "5,88%",
+      "profit_abs": "-592,28 ₽"
     },
     {
       "operation": "Покупка",
@@ -8310,8 +8394,8 @@
       "price": "556,40 ₽",
       "commission": "16,69 ₽",
       "amount": "28 779,69 ₽",
-      "profit_pct": "8,06%",
-      "profit_abs": "+2 319,81 ₽"
+      "profit_pct": "4,88%",
+      "profit_abs": "+1 404,31 ₽"
     },
     {
       "operation": "Покупка",
@@ -8322,8 +8406,8 @@
       "price": "624,20 ₽",
       "commission": "18,73 ₽",
       "amount": "31 872,73 ₽",
-      "profit_pct": "17,52%",
-      "profit_abs": "+5 583,77 ₽"
+      "profit_pct": "14,7%",
+      "profit_abs": "+4 686,27 ₽"
     },
     {
       "operation": "Покупка",
@@ -8334,8 +8418,8 @@
       "price": "582,20 ₽",
       "commission": "69,86 ₽",
       "amount": "120 059,86 ₽",
-      "profit_pct": "31,93%",
-      "profit_abs": "+19 168,07 ₽"
+      "profit_pct": "31,75%",
+      "profit_abs": "+19 062,07 ₽"
     },
     {
       "operation": "Покупка",
@@ -8346,8 +8430,8 @@
       "price": "755,00 ₽",
       "commission": "58,89 ₽",
       "amount": "99 234,59 ₽",
-      "profit_pct": "14,71%",
-      "profit_abs": "+11 229,70 ₽"
+      "profit_pct": "14,75%",
+      "profit_abs": "+11 255,70 ₽"
     },
     {
       "operation": "Покупка",
@@ -8358,8 +8442,8 @@
       "price": "770,20 ₽",
       "commission": "6,93 ₽",
       "amount": "11 767,08 ₽",
-      "profit_pct": "15,48%",
-      "profit_abs": "+1 821,87 ₽"
+      "profit_pct": "15,13%",
+      "profit_abs": "+1 780,77 ₽"
     },
     {
       "operation": "Покупка",
@@ -8370,10 +8454,10 @@
       "price": "834,61 ₽",
       "commission": "25,04 ₽",
       "amount": "41 785,54 ₽",
-      "profit_pct": "6,07%",
-      "profit_abs": "+2 537,43 ₽"
+      "profit_pct": "6,74%",
+      "profit_abs": "+2 814,96 ₽"
     }
   ],
-  "old_count": 28,
-  "old_at": 1797977757
+  "old_count": 35,
+  "old_at": 1798018771
 }
