@@ -8003,7 +8003,7 @@
   },
   "count": 4298,
   "baseline": true,
-  "warn_at": 1798545844,
+  "warn_at": 1798672471,
   "pairs": [
     "422491613"
   ],
@@ -8025,9 +8025,9 @@
     778627068,
     778627069
   ],
-  "error": "",
-  "how": "browser",
-  "last_ok": 1798653160,
+  "error": "ни один способ не вернул HTML",
+  "how": "http",
+  "last_ok": 1798672473,
   "pending": [],
   "deep": false,
   "pages": 1,
